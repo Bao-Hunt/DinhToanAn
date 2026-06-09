@@ -30,7 +30,8 @@ def init_background():
         from sentence_transformers import SentenceTransformer
         import chromadb
 
-        client = chromadb.Client()
+        # client = chromadb.Client() tạo client tạm thời in-memory để kiểm tra kết nối
+        client = chromadb.PersistentClient(path="chroma_db")
         try:
             collection = client.get_collection(name="standards_docs")
         except Exception:

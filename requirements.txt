@@ -1,0 +1,18 @@
+# --- Xử lý dữ liệu và vector database ---
+chromadb==0.5.0
+sentence-transformers==5.5.1
+
+# --- LLM API (OpenAI hoặc tương tự) ---
+openai==1.3.5
+
+# --- Web backend ---
+fastapi==0.110.0
+uvicorn==0.29.0
+
+# --- Các tiện ích ---
+python-dotenv==1.0.1   # quản lý biến môi trường (API keys, config)
+requests==2.31.0       # gọi API ngoài
+pydantic==2.7.1        # định nghĩa schema dữ liệu
+
+# --- Nếu dùng frontend đơn giản ---
+streamlit==1.34.0      # tuỳ chọn, nếu muốn giao diện nhanh

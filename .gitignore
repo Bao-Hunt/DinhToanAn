@@ -1,0 +1,15 @@
+# Bỏ qua môi trường ảo
+env_dinhtoanan/
+.venv/
+venv/
+
+# Bỏ qua cache Python
+__pycache__/
+*.pyc
+
+# Bỏ qua dữ liệu lớn
+data/
+*.log
+
+# Bỏ qua file cấu hình riêng
+.env
